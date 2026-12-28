@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "id": "cpnotepad-background-image",
+  "sdk": 2,
+  "min_app": "0.3.7",
+  "max_app_exclusive": null,
+  "platforms": [
+    "all"
+  ],
+  "description": "Set a local image behind editor text with adjustable opacity and placement.",
+  "license": "MIT"
+}
